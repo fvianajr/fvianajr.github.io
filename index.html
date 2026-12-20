@@ -165,6 +165,8 @@
   .btn-outline{border:1px solid var(--line); color:var(--ink); background:var(--card);}
   .btn-outline:hover{border-color:var(--teal); color:var(--teal-deep);}
 
+  .numeros{display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin:0 0 44px;}
+  .numeros .metric strong{font-size:1.45rem; line-height:1.15;}
   .skills-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:28px;}
   .skill-group h3{
     font-family:'IBM Plex Mono',monospace; font-size:0.8rem; font-weight:500; text-transform:uppercase;
@@ -339,6 +341,7 @@
     .aba{padding:36px 0 36px;}
     .hero{grid-template-columns:1fr; gap:28px;}
     .skills-grid{grid-template-columns:1fr;}
+    .numeros{grid-template-columns:1fr;}
     .projects{grid-template-columns:1fr;}
     .project-card.featured{grid-column:auto;}
     .case-intro{grid-template-columns:1fr;}
@@ -394,7 +397,7 @@
       </div>
       <div class="hero-stat">
         <div class="num">~2s</div>
-        <div class="label">tempo de execução após automação<br>(antes: dezenas de minutos)</div>
+        <div class="label">tempo de execução após automação<br>(antes: horas)</div>
       </div>
     </div>
 
@@ -402,6 +405,21 @@
       <a href="mailto:vianafcj.jobs@gmail.com" class="btn btn-primary">Enviar e-mail</a>
       <a href="https://www.linkedin.com/in/vianajr/" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
       <a href="https://wa.me/5585996384966" target="_blank" rel="noopener" class="btn btn-outline">WhatsApp</a>
+    </div>
+
+    <div class="numeros" aria-label="Resultados em números">
+      <div class="metric">
+        <strong>R$ 94 mil → R$ 201 mil</strong>
+        <span>faturamento mensal em 6 meses (Ligy)</span>
+      </div>
+      <div class="metric">
+        <strong>85% → 100%</strong>
+        <span>faturas recebidas controladas e faturadas</span>
+      </div>
+      <div class="metric">
+        <strong>+35%</strong>
+        <span>aumento no NPS (Carrefour)</span>
+      </div>
     </div>
 
     <div class="section-head"><h2>Habilidades técnicas</h2></div>
@@ -450,46 +468,35 @@
         <h3>Analista de Faturamento e Automações</h3>
         <div class="company">Ligy</div>
         <ul>
-          <li>Desenvolvimento de dashboards de gestão para indicadores operacionais</li>
-          <li>Automação de rotinas internas com Python</li>
-          <li>Estruturação de processos em Sheets, Excel e SQLite</li>
+          <li>Pipeline ETL em Python (BigQuery/PostgreSQL), integrações com Pipefy e Google Sheets via API e dashboards em Power BI e Data Studio</li>
+          <li>Banco de dados da operação e rateio automático de clientes às usinas por consumo, com simulação de cenários e alertas de ajuste</li>
+          <li>Automação da baixa de faturas Enel, do reenvio ao cliente e do envio de boletos via API, com validação de vencimento e duplicidade</li>
+          <li>Gestão de carteira de clientes, score de clientes, mapa de inadimplência crítica e formulário de cancelamento para analisar churn</li>
         </ul>
-        <div class="result"><strong>Resultado:</strong> automação de manipulação de dados, integração de fontes operacionais e envio controlado de comunicações, reduzindo rotinas manuais e aumentando a rastreabilidade.</div>
+        <div class="result"><strong>Resultado:</strong> faturamento mensal de <strong>R$ 94 mil para R$ 201 mil em 6 meses</strong>; cobertura das faturas recebidas de <strong>85% para 100%</strong> com um controle que não existia; ciclo de <strong>horas para segundos</strong>.</div>
       </div>
 
       <div class="job">
-        <div class="job-meta">Abr. 2025 - Jun. 2025 · Temporário</div>
-        <h3>Analista de Customer Service I</h3>
-        <div class="company">M. Dias Branco</div>
+        <div class="job-meta">Ago. 2024 - Mar. 2025 · Contratos por projeto</div>
+        <h3>Analista de CX III (Carrefour) · Analista de CS I (M. Dias Branco, via Umana)</h3>
+        <div class="company">Carrefour · M. Dias Branco</div>
         <ul>
-          <li>Análise de KPIs operacionais com foco em melhoria contínua</li>
-          <li>Relatórios e automações em VBA e Python</li>
-          <li>Gestão de carteira de clientes e entregas via SAP S/4HANA</li>
+          <li>Carrefour: análise de feedbacks de NPS com IA generativa, formulário de satisfação e dashboard no Data Studio</li>
+          <li>Carrefour: atendimento premium no formato concierge e organização da escala da equipe de analistas júnior</li>
+          <li>M. Dias Branco: acompanhamento de pedidos de alto volume no SAP S/4HANA e automação em Python, VBA e Power Query da extração de dados e do cancelamento de pedidos</li>
         </ul>
-        <div class="result"><strong>Resultado:</strong> automação de rotinas em Excel, VBA e Power Query, reduzindo tempo de processamento e aumentando a confiabilidade dos dados.</div>
+        <div class="result"><strong>Resultado:</strong> planos de ação para a liderança que contribuíram para um aumento de <strong>+35% no NPS</strong> (Carrefour); extração e cancelamento de pedidos de <strong>vários minutos para segundos</strong>, sem erros de digitação (M. Dias Branco).</div>
       </div>
 
       <div class="job">
-        <div class="job-meta">Ago. 2024 - Abr. 2025</div>
-        <h3>Analista Sênior de Customer Experience</h3>
-        <div class="company">Carrefour</div>
+        <div class="job-meta">Mar. 2023 - Ago. 2024</div>
+        <h3>Customer Service</h3>
+        <div class="company">Concentrix (alocado em Nubank)</div>
         <ul>
-          <li>Montagem e ajuste de escalas de equipe</li>
-          <li>Análise de sentimento sobre avaliações NPS</li>
-          <li>Monitoramento de NPS/CSAT com relatórios de acompanhamento</li>
+          <li>Atendimento receptivo multicanal (telefone, chat e e-mail) a clientes PJ do Nubank</li>
+          <li>Acompanhamento de NPS, TMA e aderência a scripts, com Python para mapear gargalos de atendimento e produtividade</li>
         </ul>
-        <div class="result"><strong>Resultado:</strong> dashboards e relatórios que apoiaram decisões operacionais e melhorias na jornada do cliente.</div>
-      </div>
-
-      <div class="job">
-        <div class="job-meta">Abr. 2023 - Ago. 2024</div>
-        <h3>Advisor - Customer Service</h3>
-        <div class="company">Concentrix</div>
-        <ul>
-          <li>Atendimento ao cliente e suporte operacional diário</li>
-          <li>Treinamento de novos atendentes</li>
-        </ul>
-        <div class="result"><strong>Resultado:</strong> dashboards interativos para NPS, produtividade e aderência a scripts, identificando gaps de performance entre atendentes.</div>
+        <div class="result"><strong>Resultado:</strong> dashboard de performance, painel de macros, simulador de parcelamento e monitoramento de NPS, produtividade e ranking individual para a equipe.</div>
       </div>
 
       <div class="earlier">
@@ -556,6 +563,7 @@
       <div>
         <p><strong>Contexto:</strong> a rotina reunia faturas, cobranças e indicadores em sistemas diferentes. A conferência manual consumia tempo e aumentava o risco de perder anexos, repetir processos ou trabalhar com informação desatualizada.</p>
         <p><strong>Uso:</strong> o fluxo consulta o banco, monta a fila de faturas pendentes, acessa o portal Enel, baixa e valida os arquivos, usa Gmail quando necessário e registra o resultado para acompanhamento operacional.</p>
+        <p><strong>Resultado:</strong> a cobertura das faturas recebidas passou de 85% para 100%, com um controle que não existia, e o ciclo de baixa e envio caiu de horas para segundos.</p>
         <p><strong>Ferramentas:</strong> Python para automação, SQL para consultas e modelagem, APIs para extração de tabelas, Gmail API para leitura/envio, Cloud Run para execução em nuvem e BigQuery para análise.</p>
         <p class="stack-line">Python · SQL · Gmail API · APIs REST · SQLite · PostgreSQL · BigQuery · Cloud Run · BI</p>
       </div>
@@ -710,22 +718,48 @@ WHEN NOT MATCHED THEN INSERT ROW;</code></pre>
   var reduzido = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var animar = !reduzido && 'IntersectionObserver' in window;
   var SEL = '.eyebrow, .hero-title, .hero .lead, .hero-stat, .hero-actions, .section-head, .skill-group, ' +
-            '.job, .earlier, .project-card, .project-summary, .case-intro > div > p, .metric, .flow-step, ' +
+            '.numeros .metric, .job, .earlier, .project-card, .project-summary, .case-intro > div > p, .metric, .flow-step, ' +
             '.case-topic, .tech-section > h3, .tech-section > .code-note, .code-card, .privacy-note, ' +
             '.contact-block h2, .contact-links, .pager';
   var itens = {};
   abas.forEach(function (aba) { itens[aba.id] = Array.prototype.slice.call(aba.querySelectorAll(SEL)); });
   var observador = null;
+  var pendentes = [];
+  var geracao = 0;
+  var guarda = null;
 
   function liberar(el) {
     el.classList.remove('rv', 'on');
     el.style.transitionDelay = '';
   }
 
+  function entrar(el, k) {
+    var i = pendentes.indexOf(el);
+    if (i < 0) { return; }
+    pendentes.splice(i, 1);
+    if (observador) { observador.unobserve(el); }
+    var atraso = Math.min(k, 8) * 80;
+    el.style.transitionDelay = atraso + 'ms';
+    el.classList.add('on');
+    el._t = setTimeout(function () { liberar(el); }, 750 + atraso);
+  }
+
+  /* quando a página chega ao fim, mostra o que sobrou (blocos que ficam colados no rodapé) */
+  function revelarFim() {
+    var h = document.documentElement;
+    if (pendentes.length && window.innerHeight + window.scrollY >= h.scrollHeight - 4) {
+      pendentes.slice().forEach(function (el, k) { entrar(el, k); });
+    }
+  }
+
   function preparar(id) {
+    var minha = ++geracao; /* cada abertura de aba invalida os temporizadores da anterior */
+    clearTimeout(guarda);
     if (observador) { observador.disconnect(); observador = null; }
+    pendentes = [];
     if (!animar) { return; }
     var lista = itens[id];
+    pendentes = lista.slice();
     lista.forEach(function (el) {
       clearTimeout(el._t);
       el.style.transitionDelay = '';
@@ -735,26 +769,23 @@ WHEN NOT MATCHED THEN INSERT ROW;</code></pre>
     void document.body.offsetHeight; /* fixa o estado inicial antes de observar */
     var respondeu = false;
     /* trava de segurança: se o navegador não avisar nada em 1,5 s, mostra tudo */
-    var guarda = setTimeout(function () {
-      if (!respondeu && document.visibilityState === 'visible') {
+    guarda = setTimeout(function () {
+      if (minha === geracao && !respondeu && document.visibilityState === 'visible') {
         if (observador) { observador.disconnect(); observador = null; }
+        pendentes = [];
         lista.forEach(liberar);
       }
     }, 1500);
-    observador = new IntersectionObserver(function (entradas, obs) {
+    observador = new IntersectionObserver(function (entradas) {
+      if (minha !== geracao) { return; }
       respondeu = true;
       clearTimeout(guarda);
-      var visiveis = entradas.filter(function (e) { return e.isIntersecting; })
+      entradas.filter(function (e) { return e.isIntersecting; })
         .map(function (e) { return e.target; })
-        .sort(function (a, b) { return lista.indexOf(a) - lista.indexOf(b); });
-      visiveis.forEach(function (el, k) {
-        obs.unobserve(el);
-        var atraso = Math.min(k, 8) * 80;
-        el.style.transitionDelay = atraso + 'ms';
-        el.classList.add('on');
-        el._t = setTimeout(function () { liberar(el); }, 750 + atraso);
-      });
-    }, { threshold: 0.08, rootMargin: '0px 0px -6% 0px' });
+        .sort(function (x, y) { return lista.indexOf(x) - lista.indexOf(y); })
+        .forEach(function (el, k) { entrar(el, k); });
+      revelarFim();
+    }, { threshold: 0, rootMargin: '0px 0px -4% 0px' });
     lista.forEach(function (el) { observador.observe(el); });
   }
 
@@ -764,6 +795,7 @@ WHEN NOT MATCHED THEN INSERT ROW;</code></pre>
     var h = document.documentElement;
     var max = h.scrollHeight - h.clientHeight;
     barra.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, window.scrollY / max) : 0) + ')';
+    revelarFim();
   }
   window.addEventListener('scroll', progresso, { passive: true });
   window.addEventListener('resize', progresso);
