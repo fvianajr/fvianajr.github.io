@@ -3,28 +3,28 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Francisco Viana Jr. · Operations &amp; Data Analyst</title>
+<title>Francisco Viana Jr. · Analista de Ops., dados e automações</title>
 <meta name="description" content="Analista de operações e dados com mais de 8 anos de experiência. Python, SQL, Power BI e BigQuery para automatizar rotinas e apoiar decisões.">
-<meta name="theme-color" content="#FAFAF8">
+<meta name="theme-color" content="#0F2A43">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="Francisco Viana Jr. · Operations &amp; Data Analyst">
+<meta property="og:title" content="Francisco Viana Jr. · Analista de Ops., dados e automações">
 <meta property="og:description" content="Processos manuais viram rotinas confiáveis e mensuráveis: Python, SQL, BI e automação.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23153F3D'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='700' text-anchor='middle' fill='%23fff'%3EVJ%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230F2A43'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='700' text-anchor='middle' fill='%23E3C77A'%3EFV%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js');</script>
 <style>
   :root{
-    --bg:#FAFAF8;
-    --bg-alt:#F1F0EB;
-    --ink:#14171F;
-    --ink-soft:#565B66;
-    --line:#DEDCD3;
-    --teal:#1F6F6B;
-    --teal-deep:#153F3D;
-    --gold:#B8860B;
+    --bg:#FBF8F2;
+    --bg-alt:#F3EEE2;
+    --ink:#14202E;
+    --ink-soft:#586070;
+    --line:#E6E0D2;
+    --teal:#8A6D1F;
+    --teal-deep:#0F2A43;
+    --gold:#B8933A;
     --card:#FFFFFF;
     --radius:4px;
     --altura-topo:68px;
@@ -52,7 +52,7 @@
   /* ---------- menu superior ---------- */
   header.top{
     position:sticky; top:0; z-index:50;
-    background:rgba(250,250,248,0.94);
+    background:rgba(251,248,242,0.94);
     backdrop-filter:blur(8px);
     border-bottom:1px solid var(--line);
   }
@@ -117,13 +117,13 @@
   @keyframes traco{from{width:0;}to{width:22px;}}
   @keyframes linha{from{transform:scaleY(0);}to{transform:scaleY(1);}}
   @keyframes pulso{
-    0%{box-shadow:0 0 0 0 rgba(31,111,107,0.35);}
-    70%,100%{box-shadow:0 0 0 10px rgba(31,111,107,0);}
+    0%{box-shadow:0 0 0 0 rgba(184,147,58,0.40);}
+    70%,100%{box-shadow:0 0 0 10px rgba(184,147,58,0);}
   }
 
   .section-head{margin-bottom:34px;}
   .eyebrow{
-    font-family:'IBM Plex Mono',monospace; font-size:0.8rem;
+    font-family:'Inter',system-ui,sans-serif; font-size:0.8rem;
     color:var(--teal); text-transform:uppercase; letter-spacing:0.12em;
     margin-bottom:18px; display:flex; align-items:center; gap:10px;
   }
@@ -134,27 +134,28 @@
   /* ---------- sobre ---------- */
   .hero{
     display:grid; grid-template-columns:1.4fr 1fr; gap:48px; align-items:end;
-    padding:24px 0 32px;
+    padding:8px 0 28px;
   }
   h1.hero-title{
     font-family:'Fraunces',serif; font-weight:600;
-    font-size:clamp(2.2rem, 5vw, 3.5rem);
+    font-size:clamp(2rem, 4vw, 2.85rem);
     line-height:1.07; margin:0 0 20px;
     letter-spacing:-0.01em;
   }
   h1.hero-title:focus{outline:none;}
-  .hero p.lead{font-size:1.08rem; color:var(--ink-soft); max-width:46ch; margin:0;}
+  .hero p.lead{font-size:1.08rem; color:var(--ink-soft); max-width:54ch; margin:0;}
+  .hero p.lead strong{color:var(--ink);}
   .hero-stat{border-left:2px solid var(--teal); padding-left:20px;}
   .hero-stat .num{
     font-family:'Fraunces',serif; font-size:2.8rem; font-weight:600; color:var(--teal-deep); line-height:1;
   }
   .hero-stat .label{
-    font-family:'IBM Plex Mono',monospace; font-size:0.8rem; color:var(--ink-soft);
+    font-family:'Inter',system-ui,sans-serif; font-size:0.8rem; color:var(--ink-soft);
     text-transform:uppercase; letter-spacing:0.06em; margin-top:8px;
   }
   .hero-actions{display:flex; gap:12px; flex-wrap:wrap; padding-bottom:40px; border-bottom:1px solid var(--line); margin-bottom:44px;}
   .btn{
-    font-family:'IBM Plex Mono',monospace; font-size:0.85rem; font-weight:500;
+    font-family:'Inter',system-ui,sans-serif; font-size:0.85rem; font-weight:500;
     text-decoration:none; padding:12px 20px; border-radius:var(--radius);
     letter-spacing:0.02em; transition:.2s; display:inline-flex; align-items:center; gap:8px;
   }
@@ -165,11 +166,38 @@
   .btn-outline{border:1px solid var(--line); color:var(--ink); background:var(--card);}
   .btn-outline:hover{border-color:var(--teal); color:var(--teal-deep);}
 
-  .numeros{display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin:0 0 44px;}
+  .sobre{max-width:68ch; margin:0 0 48px;}
+  .sobre p{color:var(--ink-soft); margin:0 0 16px;}
+  .sobre ul{margin:0 0 16px; padding-left:20px; color:var(--ink-soft);}
+  .sobre li{margin-bottom:8px;}
+  .sobre strong{color:var(--ink);}
+  .sobre .ferr{font-size:0.92rem;}
+  .ident{display:flex; align-items:center; gap:14px; margin-bottom:26px;}
+  .avatar{
+    width:58px; height:58px; border-radius:50%; flex:none; object-fit:cover;
+    background:var(--teal-deep); color:#E3C77A;
+    font-family:'Fraunces',serif; font-weight:600; font-size:1.3rem; letter-spacing:0.02em;
+    display:flex; align-items:center; justify-content:center;
+    box-shadow:0 0 0 3px var(--bg), 0 0 0 4px var(--gold);
+  }
+  .ident-nome{margin:0; font-weight:600; font-size:1.02rem; line-height:1.3;}
+  .selo{margin:2px 0 0; font-size:0.84rem; color:var(--ink-soft); display:flex; align-items:center; gap:8px;}
+  .ponto{width:8px; height:8px; border-radius:50%; background:#3E8E5A; flex:none;}
+  .numeros{display:grid; grid-template-columns:1.35fr 1fr; gap:16px; margin:0 0 44px;}
+  .grafico{grid-row:span 2; display:flex; flex-direction:column;}
+  .grafico svg{width:100%; height:auto; margin-top:12px; flex:1; max-height:260px;}
+  .numeros .metric:not(.grafico){display:flex; flex-direction:column; justify-content:center;}
+  .numeros .metric:not(.grafico) strong{font-size:2rem;}
+  .grafico .rotulo{font:500 13px 'Inter',sans-serif; fill:var(--ink-soft);}
+  .grafico .valor{font:600 15px 'Inter',sans-serif; fill:var(--teal-deep);}
+  .grafico .base{stroke:var(--line); stroke-width:1;}
+  .barra{transform-box:fill-box; transform-origin:bottom;}
+  .js .aba:not([hidden]) .barra{animation:cresce .9s .2s cubic-bezier(.2,.7,.2,1) both;}
+  @keyframes cresce{from{transform:scaleY(0);}to{transform:scaleY(1);}}
   .numeros .metric strong{font-size:1.45rem; line-height:1.15;}
   .skills-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:28px;}
   .skill-group h3{
-    font-family:'IBM Plex Mono',monospace; font-size:0.8rem; font-weight:500; text-transform:uppercase;
+    font-family:'Inter',system-ui,sans-serif; font-size:0.8rem; font-weight:500; text-transform:uppercase;
     letter-spacing:0.08em; color:var(--ink-soft); margin:0 0 14px;
   }
   .tags{display:flex; flex-wrap:wrap; gap:8px;}
@@ -193,9 +221,9 @@
     width:12px; height:12px; border-radius:50%;
     background:var(--bg); border:2px solid var(--teal);
   }
-  .job.current::before{background:var(--teal); box-shadow:0 0 0 4px rgba(31,111,107,0.15);}
+  .job.current::before{background:var(--teal); box-shadow:0 0 0 4px rgba(184,147,58,0.18);}
   .job-meta{
-    font-family:'IBM Plex Mono',monospace; font-size:0.8rem; color:var(--teal-deep);
+    font-family:'Inter',system-ui,sans-serif; font-size:0.8rem; color:var(--teal-deep);
     text-transform:uppercase; letter-spacing:0.05em; margin-bottom:4px;
   }
   .job h3{font-family:'Fraunces',serif; font-size:1.25rem; margin:0 0 2px; font-weight:600;}
@@ -211,7 +239,7 @@
     margin-top:36px; padding-top:20px; border-top:1px dashed var(--line);
     font-size:0.9rem; color:var(--ink-soft);
   }
-  .earlier span{font-family:'IBM Plex Mono',monospace; color:var(--ink);}
+  .earlier span{font-family:'Inter',system-ui,sans-serif; color:var(--ink);}
 
   /* ---------- projetos ---------- */
   .projects{display:grid; grid-template-columns:1fr 1fr; gap:24px;}
@@ -222,7 +250,7 @@
   .project-card:hover{border-color:var(--teal); transform:translateY(-2px); box-shadow:0 12px 24px rgba(20,23,31,0.06);}
   .project-card.featured{grid-column:1 / -1;}
   .project-tag{
-    font-family:'IBM Plex Mono',monospace; font-size:0.78rem; color:var(--teal);
+    font-family:'Inter',system-ui,sans-serif; font-size:0.78rem; color:var(--teal);
     text-transform:uppercase; letter-spacing:0.08em;
   }
   .project-card h3{font-family:'Fraunces',serif; margin:0; font-size:1.2rem;}
@@ -231,7 +259,7 @@
   .project-list li{padding:4px 0; padding-left:16px; position:relative;}
   .project-list li::before{content:"-"; position:absolute; left:0; color:var(--teal);}
   .project-link{
-    margin-top:auto; font-family:'IBM Plex Mono',monospace; font-size:0.85rem;
+    margin-top:auto; font-family:'Inter',system-ui,sans-serif; font-size:0.85rem;
     color:var(--teal-deep); text-decoration:none; font-weight:500;
     align-self:flex-start; transition:transform .25s, color .2s;
   }
@@ -247,7 +275,7 @@
   .case-intro p{margin:0 0 16px; color:var(--ink-soft);}
   .stack-line{
     margin:8px 0 0;
-    font-family:'IBM Plex Mono',monospace; font-size:0.8rem;
+    font-family:'Inter',system-ui,sans-serif; font-size:0.8rem;
     color:var(--teal-deep); text-transform:uppercase; letter-spacing:0.04em;
   }
   .case-kpis{display:grid; grid-template-columns:1fr; gap:12px;}
@@ -260,7 +288,7 @@
     color:var(--teal-deep); margin-bottom:6px;
   }
   .metric span{
-    font-family:'IBM Plex Mono',monospace; font-size:0.78rem; letter-spacing:0.06em;
+    font-family:'Inter',system-ui,sans-serif; font-size:0.78rem; letter-spacing:0.06em;
     text-transform:uppercase; color:var(--ink-soft);
   }
   .case-flow{
@@ -270,7 +298,7 @@
   .flow-step{border-top:2px solid var(--teal); padding-top:14px; color:var(--ink-soft); font-size:0.92rem;}
   .flow-step::before{
     counter-increment:flow; content:"0" counter(flow); display:block;
-    font-family:'IBM Plex Mono',monospace; color:var(--teal-deep); font-size:0.8rem; margin-bottom:6px;
+    font-family:'Inter',system-ui,sans-serif; color:var(--teal-deep); font-size:0.8rem; margin-bottom:6px;
   }
   .case-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:20px;}
   .case-topic h3{font-family:'Fraunces',serif; font-size:1.12rem; margin:0 0 8px;}
@@ -279,13 +307,13 @@
   .tech-section h3{font-family:'Fraunces',serif; font-size:1.35rem; margin:0;}
   .code-grid{display:grid; grid-template-columns:1fr 1fr; gap:18px;}
   .code-card{
-    background:#101417; color:#E8ECE8; border:1px solid #243033;
+    background:#0F1B2A; color:#E8ECE8; border:1px solid #24334A;
     border-radius:var(--radius); overflow:hidden; min-width:0;
   }
   .code-card h4{
-    margin:0; padding:12px 14px; border-bottom:1px solid #243033;
-    font-family:'IBM Plex Mono',monospace; font-size:0.78rem; font-weight:500;
-    color:#9FCAC5; text-transform:uppercase; letter-spacing:0.06em;
+    margin:0; padding:12px 14px; border-bottom:1px solid #24334A;
+    font-family:'Inter',system-ui,sans-serif; font-size:0.78rem; font-weight:500;
+    color:#E3C77A; text-transform:uppercase; letter-spacing:0.06em;
   }
   .code-card pre{
     margin:0; padding:16px; overflow:auto;
@@ -302,6 +330,27 @@
   .contact-block{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:24px; padding:24px 0 8px;}
   .contact-block h2{max-width:16ch; font-size:2.3rem;}
   .contact-links{display:flex; gap:12px; flex-wrap:wrap;}
+  .form-contato{margin-top:40px; background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:28px; max-width:720px;}
+  .form-contato h3{font-family:'Fraunces',serif; font-size:1.35rem; margin:0 0 6px;}
+  .form-contato .dica{margin:0 0 20px; color:var(--ink-soft); font-size:0.92rem;}
+  .campos{display:grid; grid-template-columns:1fr 1fr; gap:14px;}
+  .campo{display:flex; flex-direction:column; gap:6px;}
+  .campo.cheio{grid-column:1 / -1;}
+  .campo label{font-size:0.82rem; font-weight:600; color:var(--teal-deep);}
+  .campo input, .campo textarea{
+    font:inherit; font-size:0.95rem; color:var(--ink); background:var(--bg);
+    border:1px solid var(--line); border-radius:var(--radius); padding:11px 12px; width:100%;
+  }
+  .campo textarea{min-height:120px; resize:vertical;}
+  .campo input:focus, .campo textarea:focus{outline:2px solid var(--gold); outline-offset:1px; border-color:var(--gold);}
+  .armadilha{position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden;}
+  .form-rodape{display:flex; align-items:center; gap:16px; flex-wrap:wrap; margin-top:18px;}
+  .form-rodape button{cursor:pointer; border:0; font:inherit;}
+  .form-rodape button[disabled]{opacity:.6; cursor:wait;}
+  .form-aviso{font-size:0.82rem; color:var(--ink-soft); margin:14px 0 0;}
+  .form-status{font-size:0.92rem; font-weight:600; margin:0;}
+  .form-status.ok{color:#2F7D4F;}
+  .form-status.erro{color:#A33A2E;}
 
   /* ---------- anterior / próximo ---------- */
   .pager{
@@ -309,7 +358,7 @@
     margin-top:56px; padding-top:22px; border-top:1px solid var(--line);
   }
   .pager a{
-    font-family:'IBM Plex Mono',monospace; font-size:0.85rem; text-decoration:none;
+    font-family:'Inter',system-ui,sans-serif; font-size:0.85rem; text-decoration:none;
     color:var(--teal-deep); padding:10px 0;
   }
   .pager a{display:inline-block; transition:transform .25s, color .2s;}
@@ -319,7 +368,7 @@
 
   footer{
     text-align:center; padding:32px 28px; color:var(--ink-soft); font-size:0.82rem;
-    border-top:1px solid var(--line); font-family:'IBM Plex Mono',monospace;
+    border-top:1px solid var(--line); font-family:'Inter',system-ui,sans-serif;
   }
 
   /* ---------- telas menores ---------- */
@@ -342,6 +391,7 @@
     .hero{grid-template-columns:1fr; gap:28px;}
     .skills-grid{grid-template-columns:1fr;}
     .numeros{grid-template-columns:1fr;}
+    .grafico{grid-row:auto;}
     .projects{grid-template-columns:1fr;}
     .project-card.featured{grid-column:auto;}
     .case-intro{grid-template-columns:1fr;}
@@ -349,6 +399,8 @@
     .code-grid{grid-template-columns:1fr;}
     .case-flow{grid-template-columns:1fr;}
     .contact-block{flex-direction:column; align-items:flex-start;}
+    .campos{grid-template-columns:1fr;}
+    .form-contato{padding:20px;}
     h2{font-size:1.65rem;}
   }
   @media (prefers-reduced-motion: reduce){
@@ -391,9 +443,16 @@
   <section class="aba" id="sobre" aria-labelledby="t-sobre">
     <div class="hero">
       <div>
-        <div class="eyebrow">Operations &amp; Data Analyst</div>
+        <div class="ident">
+          <div class="avatar" role="img" aria-label="Monograma de Francisco Viana Jr.">FV</div>
+          <div>
+            <p class="ident-nome">Francisco Viana Jr.</p>
+            <p class="selo"><span class="ponto" aria-hidden="true"></span>Aberto a propostas · Fortaleza, CE</p>
+          </div>
+        </div>
+        <div class="eyebrow">Analista de Ops., dados e automações</div>
         <h1 class="hero-title" id="t-sobre" tabindex="-1">Transformo processos manuais em rotinas confiáveis e mensuráveis.</h1>
-        <p class="lead">Mais de 8 anos em operações, atendimento e análise de processos. Hoje aplico Python, SQL e BI para automatizar rotinas, estruturar dados e sustentar decisões com clareza.</p>
+        <p class="lead">Analista de Ops., dados e automações com +8 anos de experiência em CS, CX e operações. Conheço o cliente e a operação por dentro e uso Python, SQL, ETL e BI para <strong>transformar dados em planos de ação</strong>.</p>
       </div>
       <div class="hero-stat">
         <div class="num">~2s</div>
@@ -402,15 +461,25 @@
     </div>
 
     <div class="hero-actions">
-      <a href="mailto:vianafcj.jobs@gmail.com" class="btn btn-primary">Enviar e-mail</a>
+      <a href="Francisco-Viana-Jr_Curriculo.pdf" download class="btn btn-primary">Baixar currículo (PDF)</a>
+      <a href="mailto:vianafcj.jobs@gmail.com" class="btn btn-outline">Enviar e-mail</a>
       <a href="https://www.linkedin.com/in/vianajr/" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
       <a href="https://wa.me/5585996384966" target="_blank" rel="noopener" class="btn btn-outline">WhatsApp</a>
     </div>
 
     <div class="numeros" aria-label="Resultados em números">
-      <div class="metric">
+      <div class="metric grafico">
         <strong>R$ 94 mil → R$ 201 mil</strong>
-        <span>faturamento mensal em 6 meses (Ligy)</span>
+        <span>faturamento mensal em 6 meses (Ligy) · +114%</span>
+        <svg viewBox="0 0 420 190" role="img" aria-label="Gráfico de barras: faturamento mensal de R$ 94 mil no início e R$ 201 mil após 6 meses">
+          <line class="base" x1="20" y1="150" x2="400" y2="150"></line>
+          <rect class="barra" x="85" y="94" width="105" height="56" rx="3" fill="#CFC4A6"></rect>
+          <rect class="barra" x="230" y="30" width="105" height="120" rx="3" fill="#0F2A43"></rect>
+          <text class="valor" x="137" y="86" text-anchor="middle">R$ 94 mil</text>
+          <text class="valor" x="282" y="22" text-anchor="middle">R$ 201 mil</text>
+          <text class="rotulo" x="137" y="172" text-anchor="middle">Início</text>
+          <text class="rotulo" x="282" y="172" text-anchor="middle">Após 6 meses</text>
+        </svg>
       </div>
       <div class="metric">
         <strong>85% → 100%</strong>
@@ -420,6 +489,19 @@
         <strong>+35%</strong>
         <span>aumento no NPS (Carrefour)</span>
       </div>
+    </div>
+
+    <div class="section-head"><h2>Sobre mim</h2></div>
+    <div class="sobre">
+      <p>Minha história começou no atendimento de alto volume, ouvindo clientes todos os dias. Foi ali que percebi que muito problema que chegava pelo telefone nascia dentro da operação: um processo manual, um dado que ninguém via, um erro que se repetia.</p>
+      <p>Foi isso que me levou a aprender Python, SQL e BI, para resolver as coisas na origem. Hoje, na prática:</p>
+      <ul>
+        <li>Construo pipelines ETL e dashboards (Power BI, Looker Studio) para acompanhar faturamento, inadimplência, churn, NPS, CSAT e TMA.</li>
+        <li>Estruturo bancos de dados e o rateio de créditos de energia entre clientes e usinas (SQL, BigQuery, PostgreSQL).</li>
+        <li>Automatizo faturamento e cobrança com Python e APIs. Criei o controle das faturas recebidas e a cobertura foi de <strong>85% para 100%</strong>, com ciclo de <strong>horas para segundos</strong>.</li>
+        <li>Uso IA generativa para analisar feedbacks de clientes e gerar planos de ação. No Carrefour, isso contribuiu para um <strong>NPS +35%</strong>.</li>
+      </ul>
+      <p class="ferr" style="margin-bottom:0"><strong>Ferramentas:</strong> Python, SQL, BigQuery, PostgreSQL, Power BI, Looker Studio, Excel, VBA, n8n, Pipefy.</p>
     </div>
 
     <div class="section-head"><h2>Habilidades técnicas</h2></div>
@@ -439,6 +521,10 @@
         <div class="tags">
           <span class="tag">Python</span>
           <span class="tag">SQL</span>
+          <span class="tag">ETL</span>
+          <span class="tag">APIs</span>
+          <span class="tag">n8n</span>
+          <span class="tag">Pipefy</span>
           <span class="tag">Cloud Run</span>
           <span class="tag">VBA</span>
           <span class="tag">Google Apps Script</span>
@@ -477,15 +563,25 @@
       </div>
 
       <div class="job">
-        <div class="job-meta">Ago. 2024 - Mar. 2025 · Contratos por projeto</div>
-        <h3>Analista de CX III (Carrefour) · Analista de CS I (M. Dias Branco, via Umana)</h3>
-        <div class="company">Carrefour · M. Dias Branco</div>
+        <div class="job-meta">Mar. 2025 - Jul. 2025</div>
+        <h3>Analista de CS</h3>
+        <div class="company">Umana (alocado em M. Dias Branco)</div>
         <ul>
-          <li>Carrefour: análise de feedbacks de NPS com IA generativa, formulário de satisfação e dashboard no Data Studio</li>
-          <li>Carrefour: atendimento premium no formato concierge e organização da escala da equipe de analistas júnior</li>
-          <li>M. Dias Branco: acompanhamento de pedidos de alto volume no SAP S/4HANA e automação em Python, VBA e Power Query da extração de dados e do cancelamento de pedidos</li>
+          <li>Acompanhamento de pedidos de alto volume no SAP S/4HANA, tratando atrasos e falta de insumos com o comercial e monitoramento</li>
+          <li>Automação em Python, VBA e Power Query da extração de dados dos pedidos (OS, volume, quantidade, peso) e do cancelamento de pedidos</li>
         </ul>
-        <div class="result"><strong>Resultado:</strong> planos de ação para a liderança que contribuíram para um aumento de <strong>+35% no NPS</strong> (Carrefour); extração e cancelamento de pedidos de <strong>vários minutos para segundos</strong>, sem erros de digitação (M. Dias Branco).</div>
+        <div class="result"><strong>Resultado:</strong> extração e cancelamento de pedidos de <strong>vários minutos para segundos</strong>, sem erros de digitação.</div>
+      </div>
+
+      <div class="job">
+        <div class="job-meta">Ago. 2024 - Mar. 2025</div>
+        <h3>Analista de CX</h3>
+        <div class="company">Carrefour</div>
+        <ul>
+          <li>Análise de feedbacks de NPS com IA generativa, formulário de satisfação e dashboard no Data Studio</li>
+          <li>Atendimento premium no formato concierge e organização da escala da equipe de analistas júnior</li>
+        </ul>
+        <div class="result"><strong>Resultado:</strong> planos de ação para a liderança que contribuíram para um aumento de <strong>+35% no NPS</strong>.</div>
       </div>
 
       <div class="job">
@@ -499,8 +595,16 @@
         <div class="result"><strong>Resultado:</strong> dashboard de performance, painel de macros, simulador de parcelamento e monitoramento de NPS, produtividade e ranking individual para a equipe.</div>
       </div>
 
-      <div class="earlier">
-        <span>2011-2016</span> Operador / Backoffice CS - Contax &nbsp;·&nbsp; <span>2021-2023</span> Merchandising - Riachuelo Iguatemi
+      <div class="job">
+        <div class="job-meta">Nov. 2011 - Nov. 2016</div>
+        <h3>BackOffice - Ponto focal</h3>
+        <div class="company">Grupo Contax · Fortaleza, CE</div>
+        <ul>
+          <li>Auditoria de vendas e monitoria de qualidade em atendimento</li>
+          <li>Criação de relatórios de desempenho em Excel com automações VBA</li>
+          <li>Atendimento ativo e receptivo, com foco na resolução de problemas e na melhoria da satisfação do cliente</li>
+        </ul>
+        <div class="result"><strong>Resultado:</strong> com a criação de fórmulas e funções nas planilhas da área, reduzi em <strong>mais de 50%</strong> o tempo de criação de relatórios de resultados e indicadores.</div>
       </div>
     </div>
 
@@ -513,7 +617,7 @@
     <div class="projects">
       <div class="project-card featured">
         <span class="project-tag">Python · SQL · APIs · BigQuery · BI</span>
-        <h3>Pipeline de Faturas, Enel e Cobranças - Ligy/Economy</h3>
+        <h3>Pipeline de Faturas, Enel e Cobranças - Ligy</h3>
         <p>Case real apresentado com dados demonstrativos: projeto que consulta o banco operacional, identifica faturas pendentes, acessa o portal Enel, usa Gmail no fluxo e organiza os dados para cobrança, BigQuery e dashboards.</p>
         <ul class="project-list">
           <li>Consulta ao banco para montar fila de faturas pendentes</li>
@@ -551,12 +655,12 @@
       </div>
     </div>
 
-    <div class="pager"><a href="#experiencia">← Experiência</a><a class="prox" href="#case-ligy">Case Ligy/Economy →</a></div>
+    <div class="pager"><a href="#experiencia">← Experiência</a><a class="prox" href="#case-ligy">Case Ligy →</a></div>
   </section>
 
   <!-- ===== CASE LIGY ===== -->
   <section class="aba" id="case-ligy" aria-labelledby="t-case" hidden>
-    <div class="section-head"><h2 id="t-case" tabindex="-1">Projeto Ligy/Economy</h2></div>
+    <div class="section-head"><h2 id="t-case" tabindex="-1">Projeto Ligy</h2></div>
     <p class="project-summary"><strong>Resumo:</strong> automação operacional para consultar pendências no banco, baixar faturas no portal Enel, usar Gmail no fluxo, registrar o processamento e organizar dados para cobrança, BigQuery e dashboards.</p>
 
     <div class="case-intro">
@@ -691,7 +795,26 @@ WHEN NOT MATCHED THEN INSERT ROW;</code></pre>
       </div>
     </div>
 
-    <div class="pager"><a href="#case-ligy">← Case Ligy/Economy</a></div>
+    <!-- Formulário: só aparece depois de colar o endereço do Apps Script em FORM_URL (veja o script no fim da página). -->
+    <form class="form-contato" id="form-contato" hidden novalidate>
+      <h3>Ou deixe uma mensagem aqui</h3>
+      <p class="dica">Eu respondo por e-mail ou telefone. Campos com * são obrigatórios.</p>
+      <div class="campos">
+        <div class="campo"><label for="f-nome">Nome *</label><input id="f-nome" name="nome" type="text" autocomplete="name" maxlength="120" required></div>
+        <div class="campo"><label for="f-empresa">Empresa ou vaga</label><input id="f-empresa" name="empresa" type="text" autocomplete="organization" maxlength="160"></div>
+        <div class="campo"><label for="f-email">E-mail *</label><input id="f-email" name="email" type="email" autocomplete="email" maxlength="160" required></div>
+        <div class="campo"><label for="f-telefone">Telefone ou WhatsApp</label><input id="f-telefone" name="telefone" type="tel" autocomplete="tel" maxlength="40"></div>
+        <div class="campo cheio"><label for="f-mensagem">Mensagem *</label><textarea id="f-mensagem" name="mensagem" maxlength="2000" required></textarea></div>
+        <div class="armadilha" aria-hidden="true"><label for="f-site">Não preencha</label><input id="f-site" name="site" type="text" tabindex="-1" autocomplete="off"></div>
+      </div>
+      <div class="form-rodape">
+        <button type="submit" class="btn btn-primary">Enviar mensagem</button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </div>
+      <p class="form-aviso">Os dados enviados servem só para eu entrar em contato com você.</p>
+    </form>
+
+    <div class="pager"><a href="#case-ligy">← Case Ligy</a></div>
   </section>
 
 </main>
@@ -705,22 +828,57 @@ WHEN NOT MATCHED THEN INSERT ROW;</code></pre>
   var abas = Array.prototype.slice.call(document.querySelectorAll('main > .aba'));
   var links = Array.prototype.slice.call(document.querySelectorAll('nav.links a'));
   var titulos = {
-    sobre: 'Operations & Data Analyst',
+    sobre: 'Analista de Ops., dados e automações',
     experiencia: 'Experiência',
     portfolio: 'Projetos',
-    'case-ligy': 'Case Ligy/Economy',
+    'case-ligy': 'Case Ligy',
     contato: 'Contato'
   };
   var nome = 'Francisco Viana Jr.';
   var primeira = true;
 
+  /* ---- formulário de contato (grava numa planilha do Google) ----
+     Cole entre as aspas o endereço que o Apps Script gera ao implantar o app da Web.
+     Enquanto estiver vazio, o formulário fica escondido. */
+  var FORM_URL = '';
+  var form = document.getElementById('form-contato');
+  if (form && FORM_URL) {
+    form.hidden = false;
+    var status = document.getElementById('form-status');
+    var botao = form.querySelector('button[type=submit]');
+    form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      status.className = 'form-status';
+      var d = new FormData(form);
+      var email = String(d.get('email') || '').trim();
+      if (!String(d.get('nome') || '').trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !String(d.get('mensagem') || '').trim()) {
+        status.textContent = 'Preencha nome, e-mail válido e mensagem.';
+        status.className = 'form-status erro';
+        return;
+      }
+      botao.disabled = true;
+      status.textContent = 'Enviando...';
+      fetch(FORM_URL, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(d) })
+        .then(function () {
+          form.reset();
+          status.textContent = 'Mensagem enviada. Obrigado! Eu respondo em breve.';
+          status.className = 'form-status ok';
+        })
+        .catch(function () {
+          status.textContent = 'Não consegui enviar. Use o e-mail ou o WhatsApp acima.';
+          status.className = 'form-status erro';
+        })
+        .then(function () { botao.disabled = false; });
+    });
+  }
+
   /* ---- animações de entrada ---- */
   var reduzido = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var animar = !reduzido && 'IntersectionObserver' in window;
-  var SEL = '.eyebrow, .hero-title, .hero .lead, .hero-stat, .hero-actions, .section-head, .skill-group, ' +
-            '.numeros .metric, .job, .earlier, .project-card, .project-summary, .case-intro > div > p, .metric, .flow-step, ' +
+  var SEL = '.ident, .eyebrow, .hero-title, .hero .lead, .hero-stat, .hero-actions, .section-head, .skill-group, ' +
+            '.numeros .metric, .sobre, .job, .earlier, .project-card, .project-summary, .case-intro > div > p, .metric, .flow-step, ' +
             '.case-topic, .tech-section > h3, .tech-section > .code-note, .code-card, .privacy-note, ' +
-            '.contact-block h2, .contact-links, .pager';
+            '.contact-block h2, .contact-links, .form-contato, .pager';
   var itens = {};
   abas.forEach(function (aba) { itens[aba.id] = Array.prototype.slice.call(aba.querySelectorAll(SEL)); });
   var observador = null;
